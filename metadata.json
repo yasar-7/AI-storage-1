@@ -1,0 +1,6 @@
+{
+  "name": "Sonic AI Storage",
+  "description": "Lightweight, offline-capable AI media intelligence, smart tagging, duplicate detection, and resilient storage manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

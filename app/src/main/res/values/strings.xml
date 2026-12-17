@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Sonic AI Storage</string>
+    <string name="scan_channel_name">Background Media Scan</string>
+    <string name="scan_channel_desc">Shows live progress, category, pause, resume, and cancel actions during background media indexing.</string>
+    <string name="nav_vault">Vault</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_whatsapp">WhatsApp</string>
+    <string name="nav_cleanup">Cleanup</string>
+    <string name="nav_studio">Studio</string>
+    <string name="action_start_scan">Start Smart Scan</string>
+    <string name="action_resume_scan">Resume Scan</string>
+    <string name="action_pause_scan">Pause</string>
+    <string name="action_cancel_scan">Cancel</string>
+</resources>
